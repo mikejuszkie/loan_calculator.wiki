@@ -28,10 +28,9 @@ done
         Account_two         |$           20000.00|                6.50%
 
 Please enter your monthly contribution to Account_one:200
-Total cost of Account_one : $      0.00
 
 Please enter your monthly contribution to Account_two:200
-Total cost of Account_two : $      0.00
+
 Account             |Loan Ammount        |interest            |monthly payments    |number of payments  |Total Paid Back
 -----------------------------------------------------------------------------------------------------------------------------
 Account_one         |$           12000.00|               4.00%|$             200.00|                  67|$           13388.57
